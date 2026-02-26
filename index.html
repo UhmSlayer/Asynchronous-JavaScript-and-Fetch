@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<title>Pokemon Searcher</title>
+		<script src="js.js">
+		</script>
+
+        <style>
+        body {
+            text-align: center;
+        }
+        </style>
+	</head>
+	
+	
+	<body style="background-color: rgb(145, 207, 228);">
+		<label for="pokemon">Pokemon Name or ID</label> <br><input id="pokemon" type="text">
+		
+		<button onclick="getPokemonInformation()">Find</button><br><br>
+
+
+        <img style="background-color: rgb(255, 255, 255);" id="pokemonImage" width="500" height="400"><br>
+        <audio id="pokemonCry" controls></audio>
+
+        <br><br>
+        <select id="move1" ></select>
+        <select id="move2"></select><br>
+        <select id="move3"></select>
+        <select id="move4"></select><br>
+
+        <button onclick="addToTeam()">Add to Team</button>
+
+        <div id="teamArea"></div>
+	</body>
+	
+	
+</html>
